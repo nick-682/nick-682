@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --background: 230 15% 10%;
+  --foreground: 0 0% 95%;
+  --card: 230 15% 13%;
+  --card-foreground: 0 0% 95%;
+  --popover: 230 15% 13%;
+  --popover-foreground: 0 0% 95%;
+  --primary: 145 60% 45%;
+  --primary-foreground: 230 15% 10%;
+  --secondary: 230 10% 18%;
+  --secondary-foreground: 0 0% 95%;
+  --muted: 230 10% 18%;
+  --muted-foreground: 0 0% 55%;
+  --accent: 45 70% 50%;
+  --accent-foreground: 230 15% 10%;
+  --destructive: 0 65% 50%;
+  --destructive-foreground: 0 0% 95%;
+  --border: 230 10% 22%;
+  --input: 230 10% 18%;
+  --ring: 145 60% 45%;
+  --chart-1: 145 60% 45%;
+  --chart-2: 200 60% 50%;
+  --chart-3: 45 70% 50%;
+  --chart-4: 280 50% 55%;
+  --chart-5: 0 65% 50%;
+  --radius: 0.5rem;
+  --sidebar: 230 15% 7%;
+  --sidebar-foreground: 0 0% 95%;
+  --sidebar-primary: 145 60% 45%;
+  --sidebar-primary-foreground: 230 15% 10%;
+  --sidebar-accent: 230 10% 15%;
+  --sidebar-accent-foreground: 0 0% 95%;
+  --sidebar-border: 230 10% 20%;
+  --sidebar-ring: 145 60% 45%;
+}
+
+
+
+@theme inline {
+  --font-sans: "Inter", "Inter Fallback", sans-serif;
+  --font-mono: "JetBrains Mono", "JetBrains Mono Fallback", monospace;
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-chart-1: hsl(var(--chart-1));
+  --color-chart-2: hsl(var(--chart-2));
+  --color-chart-3: hsl(var(--chart-3));
+  --color-chart-4: hsl(var(--chart-4));
+  --color-chart-5: hsl(var(--chart-5));
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: hsl(var(--sidebar));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+  --color-sidebar-primary: hsl(var(--sidebar-primary));
+  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-ring: hsl(var(--sidebar-ring));
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
